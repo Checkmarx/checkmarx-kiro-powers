@@ -1,5 +1,11 @@
 ﻿# Checkmarx Developer Assist Power for Kiro
 
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![Release](https://img.shields.io/github/v/release/Checkmarx/checkmarx-kiro-powers)](https://github.com/Checkmarx/checkmarx-kiro-powers/releases)
+[![Link Check](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/link-check.yml/badge.svg)](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/link-check.yml)
+[![Markdown Lint](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/markdown-lint.yml)
+[![DCO](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/dco.yml/badge.svg)](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/dco.yml)
+
 This repo is the public repo for installing the "Checkmarx Developer Assist" Power into the Kiro (Amazon's AI agent) IDE. A Kiro Power is a packaged extension that adds specialized capabilities to the Kiro AI development environment. Extensive docs on what powers are, how to install them, and how to use them can be found here: <https://kiro.dev/docs/powers/>.
 
 The Checkmarx Power brings AI-powered application security scanning directly into your development workflow, enabling real-time vulnerability detection and remediation for SAST, secrets, IaC, containers, and open source dependencies.
@@ -58,10 +64,10 @@ You need to configure the MCP server for this Power:
    {
      "mcpServers": {
        "checkmarx": {
-         "url": "https://eu.ast.checkmarx.net/api/security-mcp/mcp",
+         "url": "<Checkmarx_one_base_url>/api/security-mcp/mcp",
          "headers": {
            "cx-origin": "Kiro",
-           "Authorization": "eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9..."
+           "Authorization": "<Checkmarx_one_API_key>"
          }
        }
      }

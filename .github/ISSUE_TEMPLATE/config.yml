@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 GitHub Discussions
+    url: https://github.com/Checkmarx/checkmarx-kiro-powers/discussions
+    about: Ask questions and discuss ideas with the community
+  - name: 📚 Documentation
+    url: https://github.com/Checkmarx/checkmarx-kiro-powers/blob/main/checkmarx-power/POWER.md
+    about: Read the full Power documentation and workflows
+  - name: 🔒 Security Vulnerability
+    url: https://github.com/Checkmarx/checkmarx-kiro-powers/security/advisories/new
+    about: Report a security vulnerability privately (use this instead of opening an issue)
+  - name: 🆘 Checkmarx Support
+    url: https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/
+    about: Get help from Checkmarx support team
