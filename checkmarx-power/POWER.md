@@ -361,8 +361,8 @@ Here's the updated Dockerfile..."
 
 This power integrates with Checkmarx MCP Server.
 
-- [Privacy Policy](https://checkmarx.com/privacy-policy/)
-- [Support](https://support.checkmarx.com/)
+- [Privacy Policy](https://checkmarx.com/legal/privacy-policy/)
+- [Support](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/)
 
 ---
 
