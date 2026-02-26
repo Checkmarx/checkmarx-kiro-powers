@@ -11,17 +11,11 @@ Security fixes are provided for the latest `main` branch state.
 
 ## Reporting a Vulnerability
 
-Please report vulnerabilities privately. Do **not** open public GitHub issues for
-security findings.
+Please report vulnerabilities privately to the **Checkmarx One Integrations Team** via the [Checkmarx Support Portal](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/login/).
 
-Preferred channels:
+Do **not** open public GitHub issues for security findings.
 
-1. GitHub private vulnerability report:
-   - `https://github.com/Checkmarx/checkmarx-kiro-powers/security/advisories/new`
-2. Checkmarx Support Portal:
-   - Report security issues to the **Checkmarx One integrations team** via the [Checkmarx Support Portal](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/login/)
-
-Use the form in [VULNERABILITY_REPORT.md](VULNERABILITY_REPORT.md) when submitting.
+Use the form in [VULNERABILITY_REPORT.md](VULNERABILITY_REPORT.md) when submitting your report.
 
 ## What to Include
 

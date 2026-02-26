@@ -7,8 +7,8 @@ contact_links:
     url: https://github.com/Checkmarx/checkmarx-kiro-powers/blob/main/checkmarx-power/POWER.md
     about: Read the full Power documentation and workflows
   - name: 🔒 Security Vulnerability
-    url: https://github.com/Checkmarx/checkmarx-kiro-powers/security/advisories/new
-    about: Report a security vulnerability privately (use this instead of opening an issue)
+    url: https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/login/
+    about: Report security vulnerabilities to the Checkmarx One Integrations Team via the Support Portal
   - name: 🆘 Checkmarx Support
     url: https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/
     about: Get help from Checkmarx support team
