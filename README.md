@@ -1,6 +1,6 @@
 ﻿# Checkmarx Developer Assist Power for Kiro
 
-This repo is the public repo for installing the "Checkmarx Developer Assist" Power into the Kiro (Amazon's AI agent) IDE. A Kiro Power is a packaged extension that adds specialized capabilities to the Kiro AI development environment. Extensive docs on what powers are, how to install them, and how to use them can be found here: https://kiro.dev/docs/powers/.
+This repo is the public repo for installing the "Checkmarx Developer Assist" Power into the Kiro (Amazon's AI agent) IDE. A Kiro Power is a packaged extension that adds specialized capabilities to the Kiro AI development environment. Extensive docs on what powers are, how to install them, and how to use them can be found here: <https://kiro.dev/docs/powers/>.
 
 The Checkmarx Power brings AI-powered application security scanning directly into your development workflow, enabling real-time vulnerability detection and remediation for SAST, secrets, IaC, containers, and open source dependencies.
 
@@ -8,7 +8,7 @@ The Checkmarx Power brings AI-powered application security scanning directly int
 
 ### Prerequisites
 
-1. **Kiro IDE** - Free tier available at [kiro.ai](https://kiro.ai)
+1. **Kiro IDE** - Free tier available at [kiro.dev/pricing](https://kiro.dev/pricing/)
 2. **Checkmarx One Account** with Developer Assist enabled
    - Subscribe via [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-xbxjoco7f6xwi)
    - Or sign up at [Checkmarx One](https://checkmarx.com)
@@ -18,7 +18,7 @@ The Checkmarx Power brings AI-powered application security scanning directly int
 
 ### Installation
 
-**Install via GitHub**
+#### Install via GitHub
 
 1. Open Kiro IDE
 2. Access the Powers panel:
@@ -95,7 +95,7 @@ Once the Checkmarx Power is installed in the Kiro IDE, you'll be able to use all
 
 Simply chat with Kiro and ask for security help:
 
-```
+```text
 You: "Can you check if there are any security vulnerabilities in this code?"
 
 Kiro: [Uses Checkmarx codeRemediation to scan and analyze]
@@ -120,6 +120,7 @@ For detailed workflows and examples, see [POWER.md](checkmarx-power/POWER.md).
 **Solutions:**
 
 1. **Verify your Checkmarx One base URL is correct**:
+
    ```bash
    # Your URL should look like one of these:
    https://eu.ast.checkmarx.net
@@ -134,6 +135,7 @@ For detailed workflows and examples, see [POWER.md](checkmarx-power/POWER.md).
    - Generate a new key if needed
 
 3. **Ensure the URL format in mcp.json is correct**:
+
    ```json
    "url": "<base_url>/api/security-mcp/mcp"
    ```
@@ -151,15 +153,18 @@ For detailed workflows and examples, see [POWER.md](checkmarx-power/POWER.md).
 ### Remediation Tool Errors
 
 **Error:** "Remediation not available for this risk type"
+
 - Some risk types may require manual remediation
 - Check [POWER.md](checkmarx-power/POWER.md) for supported remediation types
 
 **Error:** "Package remediation failed"
+
 - Verify the package name and version are correct
 - Check if a remediated version exists in the package registry
 - Consider alternative packages with equivalent functionality
 
 **Error:** "Language not supported"
+
 - ASCA currently supports: Java, JavaScript (Node.js), C#, Go, and Python
 - Other languages may be added in future releases
 
@@ -167,7 +172,8 @@ For detailed workflows and examples, see [POWER.md](checkmarx-power/POWER.md).
 
 Run these checks to verify everything is working:
 
-**1. Check MCP Configuration**
+#### 1. Check MCP Configuration
+
 ```json
 // Your mcp.json should have valid values (not placeholders):
 {
@@ -183,16 +189,19 @@ Run these checks to verify everything is working:
 }
 ```
 
-**2. Test Authentication**
+#### 2. Test Authentication
+
 - Open Kiro chat
 - Ask: "Can you use Checkmarx to check for vulnerabilities?"
 - If configured correctly, Kiro will acknowledge it can use Checkmarx tools
 
-**3. Verify Checkmarx One Access**
+#### 3. Verify Checkmarx One Access
+
 - Log in to your Checkmarx One portal in a browser
 - Ensure you can access the portal successfully
 
-**4. Check Power Installation**
+#### 4. Check Power Installation
+
 - In Kiro Powers panel, verify "Checkmarx" appears in the list
 - Ensure it's enabled (not greyed out)
 
@@ -209,10 +218,9 @@ Run these checks to verify everything is working:
 ## Documentation & Support
 
 - **Full Documentation**: See [POWER.md](checkmarx-power/POWER.md) for detailed workflows, troubleshooting, and best practices
-- **Checkmarx Docs**: https://docs.checkmarx.com/en/34965-405960-checkmarx-developer-assist.html
-- **Kiro Powers Guide**: https://kiro.dev/docs/powers/
+- **Checkmarx Docs**: <https://docs.checkmarx.com/en/34965-405960-checkmarx-developer-assist.html>
+- **Kiro Powers Guide**: <https://kiro.dev/docs/powers/>
 - **Support**: Contact Checkmarx Support or your account team
-
 
 ## Open Source Project Health
 
@@ -227,5 +235,3 @@ This repository includes standard FOSS governance files:
 - [Code Owners](.github/CODEOWNERS)
 
 Issue and pull request templates are available under .github/.
-
-

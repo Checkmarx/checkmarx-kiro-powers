@@ -41,4 +41,3 @@ Use the form in [VULNERABILITY_REPORT.md](VULNERABILITY_REPORT.md) when submitti
 
 If you act in good faith, avoid privacy violations, and do not disrupt systems,
 we will treat your report as authorized security research.
-

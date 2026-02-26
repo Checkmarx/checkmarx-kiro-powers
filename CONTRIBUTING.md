@@ -4,18 +4,17 @@ Welcome and thank you for considering contributing to the Checkmarx Kiro Power p
 
 Reading and following these guidelines will help us make the contribution process easy and effective for everyone involved. It also communicates that you agree to respect the time of the developers managing and developing these open source projects. In return, we will reciprocate that respect by addressing your issue, assessing changes, and helping you finalize your pull requests.
 
-
 ## Quicklinks
 
 - [Contributing to Checkmarx Kiro Power](#contributing-to-checkmarx-kiro-power)
-    - [Quicklinks](#quicklinks)
-    - [Code of Conduct](#code-of-conduct)
-    - [Getting Started](#getting-started)
-    - [Issues](#issues)
-        - [Templates](#templates)
-    - [Pull Requests](#pull-requests)
-        - [Templates](#templates-1)
-    - [Resources](#resources)
+  - [Quicklinks](#quicklinks)
+  - [Code of Conduct](#code-of-conduct)
+  - [Getting Started](#getting-started)
+  - [Issues](#issues)
+    - [Templates](#templates)
+  - [Pull Requests](#pull-requests)
+    - [Templates](#templates-1)
+  - [Resources](#resources)
 
 ## Code of Conduct
 
@@ -42,6 +41,7 @@ If you find an Issue that addresses the problem you're having, please add your o
 ### Templates
 
 The following templates will be used within Checkmarx github repositories
+
 - [Feature Request Template](.github/ISSUE_TEMPLATE/feature_request.yml)
 - [Bug Report Template](.github/ISSUE_TEMPLATE/bug_report.yml)
 
@@ -58,7 +58,7 @@ PRs to our source are always welcome and can be a quick way to get your fix or i
 
 For changes that address core functionality or would require breaking changes (e.g. a major release), please open an Issue to discuss your proposal first.
 
-In general, we follow the _fork-and-pull_ Git workflow
+In general, we follow the *fork-and-pull* Git workflow
 
 1. Fork the repository to your own Github account
 2. Clone the project to your machine
@@ -67,7 +67,7 @@ In general, we follow the _fork-and-pull_ Git workflow
 5. Push changes to your fork
 6. Open a PR in our repository and follow the PR template so that we can efficiently review and assess the changes. *Ensure an associated Issue has been accepted by the Checkmarx team.*
 
-### Templates
+### Pull Request Template
 
 The following template will be used within Checkmarx github repositories
 
