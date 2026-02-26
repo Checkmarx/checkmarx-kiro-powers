@@ -228,6 +228,17 @@ Run these checks to verify everything is working:
 - **Kiro Powers Guide**: <https://kiro.dev/docs/powers/>
 - **Support**: Contact Checkmarx Support or your account team
 
+## Community
+
+We welcome your feedback and contributions!
+
+- **Report Issues or Feature Requests**: [GitHub Issues](https://github.com/Checkmarx/checkmarx-kiro-powers/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Checkmarx/checkmarx-kiro-powers/discussions)
+- **Support**: Contact the Checkmarx One Integrations Team via the [Checkmarx Support Portal](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/login/)
+- **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines
+
+This project is maintained by the **Checkmarx One Integrations Team** and released under the [Apache 2.0 License](LICENSE).
+
 ## Open Source Project Health
 
 This repository includes standard FOSS governance files:

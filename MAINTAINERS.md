@@ -2,11 +2,9 @@
 
 This file defines project maintainers and ownership areas.
 
-Replace placeholder contact details before publishing.
-
-| Name | GitHub | Email | Areas |
+| Name | GitHub | Contact | Areas |
 | --- | --- | --- | --- |
-| Primary Maintainer | `<github-handle-or-team>` | `<community-dl@example.com>` | Whole repository |
+| Checkmarx One Integrations Team | `@Checkmarx/kiro-power-maintainers` | [Checkmarx Support Portal](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/login/) | Whole repository |
 
 ## Responsibilities
 

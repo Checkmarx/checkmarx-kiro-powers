@@ -18,8 +18,8 @@ Preferred channels:
 
 1. GitHub private vulnerability report:
    - `https://github.com/Checkmarx/checkmarx-kiro-powers/security/advisories/new`
-2. Security distribution list:
-   - `<security-dl@example.com>`
+2. Checkmarx Support Portal:
+   - Report security issues to the **Checkmarx One integrations team** via the [Checkmarx Support Portal](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/login/)
 
 Use the form in [VULNERABILITY_REPORT.md](VULNERABILITY_REPORT.md) when submitting.
 

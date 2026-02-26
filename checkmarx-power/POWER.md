@@ -69,12 +69,14 @@ The MCP server requires two configuration values:
       "url": "https://deu.ast.checkmarx.net/api/security-mcp/mcp",
       "headers": {
         "cx-origin": "Kiro",
-        "Authorization": "eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9..."
+        "Authorization": "<YOUR_CHECKMARX_API_KEY_TOKEN>"
       }
     }
   }
 }
 ```
+
+> **Note**: Replace `<YOUR_CHECKMARX_API_KEY_TOKEN>` with your actual Checkmarx One API key token.
 
 #### Step 3: Verify Connection
 
