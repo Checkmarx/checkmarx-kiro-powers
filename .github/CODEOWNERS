@@ -1,0 +1,6 @@
+# Replace with your actual maintainer team/users.
+* @Checkmarx/kiro-power-maintainers
+
+# Kiro Power package ownership
+/checkmarx-power/ @Checkmarx/kiro-power-maintainers
+/README.md @Checkmarx/kiro-power-maintainers
