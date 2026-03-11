@@ -188,7 +188,7 @@ Run these checks to verify everything is working:
       "url": "https://eu.ast.checkmarx.net/api/security-mcp/mcp",  // Real URL
       "headers": {
         "cx-origin": "Kiro",
-        "Authorization": "eyJ..."  // Real token
+        "Authorization": "<Checkmarx_one_API_key>"  // Real token
       }
     }
   }
@@ -246,8 +246,6 @@ This repository includes standard FOSS governance files:
 - [LICENSE](LICENSE)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Contributing Guide](CONTRIBUTING.md)
-- [Security Policy](SECURITY.md)
-- [Vulnerability Report Form](VULNERABILITY_REPORT.md)
 - [Maintainers](MAINTAINERS.md)
 - [Code Owners](.github/CODEOWNERS)
 
