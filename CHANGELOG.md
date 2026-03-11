@@ -22,9 +22,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `CODE_OF_CONDUCT.md` — Contributor Covenant v2.1
 - `CONTRIBUTING.md` — Contribution workflow, DCO sign-off instructions, secret
   safety warnings
-- `SECURITY.md` — Vulnerability reporting policy with GitHub Security Advisory
-  integration and safe harbor clause
-- `VULNERABILITY_REPORT.md` — Structured vulnerability report template
 - `MAINTAINERS.md` — Project ownership and responsibility definitions
 - `.github/CODEOWNERS` — Team-level code ownership for all paths
 - `.github/workflows/dco.yml` — DCO sign-off enforcement on all pull requests
