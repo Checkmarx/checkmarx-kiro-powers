@@ -1,4 +1,6 @@
 # Changelog
+user=blabalab
+password=12334
 
 All notable changes to this project will be documented in this file.
 
