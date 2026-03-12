@@ -1,7 +1,6 @@
 ﻿# Checkmarx Developer Assist Power for Kiro
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Release](https://img.shields.io/github/v/release/Checkmarx/checkmarx-kiro-powers)](https://github.com/Checkmarx/checkmarx-kiro-powers/releases)
 [![Link Check](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/link-check.yml/badge.svg)](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/link-check.yml)
 [![Markdown Lint](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/markdown-lint.yml/badge.svg)](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/markdown-lint.yml)
 [![DCO](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/dco.yml/badge.svg)](https://github.com/Checkmarx/checkmarx-kiro-powers/actions/workflows/dco.yml)
@@ -233,7 +232,6 @@ Run these checks to verify everything is working:
 We welcome your feedback and contributions!
 
 - **Report Issues or Feature Requests**: [GitHub Issues](https://github.com/Checkmarx/checkmarx-kiro-powers/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Checkmarx/checkmarx-kiro-powers/discussions)
 - **Support**: Contact the Checkmarx One Integrations Team via the [Checkmarx Support Portal](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/login/)
 - **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines
 
