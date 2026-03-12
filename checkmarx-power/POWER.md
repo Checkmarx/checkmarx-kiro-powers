@@ -361,7 +361,7 @@ Here's the updated Dockerfile..."
 
 ## Checkmarx MCP License and Support
 
-This power integrates with Checkmarx MCP Server.
+This power integrates with Checkmarx MCP Server (Proprietary).
 
 - [Privacy Policy](https://checkmarx.com/legal/privacy-policy/)
 - [Support](https://support.checkmarx.com/CheckmarxCustomerServiceCommunity/s/)
