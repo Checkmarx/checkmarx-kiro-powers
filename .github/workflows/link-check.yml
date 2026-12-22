@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
 
       - name: Check links
-        uses: lycheeverse/lychee-action@8646ba30535128ac92d33dfc9133794bfdd9b411 # v2
+        uses: step-security/lychee-action@39a74552307cd9c1bec56883aa8df6ae03f3ca35 # v2.9.0
         with:
           args: >
             --verbose
